@@ -1,0 +1,7 @@
+package com.krikbuzz.dto;
+
+public record AskResponse(
+        String answer,
+        boolean grounded,
+        String source
+) {}
